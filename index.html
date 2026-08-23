@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Yashika 💗</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, #ffd6e8, #fff0f7, #ffc1dc);
+    color: #7a2450;
+    overflow-x: hidden;
+}
+
+/* ---------- OPENING POPUP ---------- */
+
+.popup {
+    position: fixed;
+    inset: 0;
+    background: rgba(255, 182, 210, 0.96);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    animation: popupFade 0.8s ease;
+}
+
+.popup-box {
+    width: 90%;
+    max-width: 430px;
+    padding: 45px 25px;
+    text-align: center;
+    background: white;
+    border-radius: 35px;
+    box-shadow: 0 20px 60px rgba(170, 50, 100, 0.3);
+    border: 3px solid #ff9fc5;
+}
+
+.big-heart {
+    font-size: 100px;
+    animation: heartbeat 1s infinite;
+}
+
+.popup h2 {
+    color: #e83e83;
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+.popup p {
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+.open-btn {
+    border: none;
+    padding: 14px 30px;
+    border-radius: 50px;
+    background: linear-gradient(135deg, #ff4f91, #ff83b1);
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(230, 60, 130, 0.3);
+}
+
+.open-btn:hover {
+    transform: scale(1.06);
+}
+
+/* ---------- MAIN CARD ---------- */
+
+.container {
+    width: 92%;
+    max-width: 750px;
+    margin: 45px auto;
+    padding: 45px 25px;
+    text-align: center;
+    background: rgba(255,255,255,0.82);
+    border-radius: 35px;
+    border: 2px solid #ffb6d2;
+    box-shadow: 0 20px 60px rgba(190, 70, 120, 0.2);
+    position: relative;
+    z-index: 2;
+}
+
+.ribbon {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #ffe0ed;
+    color: #d93676;
+    border-radius: 50px;
+    font-weight: bold;
+}
+
+.cake {
+    font-size: 90px;
+    margin: 20px;
+    animation: bounce 2s infinite;
+}
+
+h1 {
+    font-size: clamp(45px, 10vw, 75px);
+    color: #e83e83;
+    text-shadow: 3px 3px 0 #ffd1e2;
+}
+
+.name {
+    font-size: 35px;
+    color: #b72865;
+    margin: 8px 0;
+}
+
+.date {
+    display: inline-block;
+    margin: 15px;
+    padding: 10px 22px;
+    border-radius: 50px;
+    background: #fff0f6;
+    color: #d93676;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.message {
+    max-width: 600px;
+    margin: 25px auto;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.message-box {
+    margin-top: 25px;
+    padding: 25px;
+    background: linear-gradient(135deg, #fff1f7, #ffe1ed);
+    border-radius: 25px;
+    border: 1px solid #ffc0d8;
+}
+
+/* ---------- BUTTON ---------- */
+
+.surprise-btn {
+    margin-top: 25px;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 50px;
+    background: #e83e83;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.surprise-btn:hover {
+    transform: scale(1.07);
+}
+
+#surprise {
+    display: none;
+    margin-top: 25px;
+    padding: 20px;
+    border-radius: 20px;
+    background: #fff0f6;
+    font-size: 19px;
+    animation: appear 0.7s ease;
+}
+
+/* ---------- FLOATING HEARTS ---------- */
+
+.heart {
+    position: fixed;
+    bottom: -50px;
+    font-size: 25px;
+    animation: floatHeart 8s linear infinite;
+    opacity: 0.7;
+    z-index: 1;
+}
+
+.heart:nth-child(1) {
+    left: 5%;
+    animation-delay: 0s;
+}
+
+.heart:nth-child(2) {
+    left: 20%;
+    animation-delay: 2s;
+}
+
+.heart:nth-child(3) {
+    left: 40%;
+    animation-delay: 4s;
+}
+
+.heart:nth-child(4) {
+    left: 65%;
+    animation-delay: 1s;
+}
+
+.heart:nth-child(5) {
+    left: 85%;
+    animation-delay: 3s;
+}
+
+/* ---------- ANIMATIONS ---------- */
+
+@keyframes heartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.18);
+    }
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@keyframes floatHeart {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0.8;
+    }
+
+    100% {
+        transform: translateY(-120vh) rotate(30deg);
+        opacity: 0;
+    }
+}
+
+@keyframes popupFade {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes appear {
+    from {
+        transform: scale(0.7);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* ---------- FOOTER ---------- */
+
+footer {
+    margin-top: 30px;
+    color: #a94c73;
+    font-size: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- =====================================================
+     BACKGROUND MUSIC
+     Keep this HTML file and the MP3 in the SAME folder.
+     ===================================================== -->
+
+<audio id="birthdayMusic" loop preload="auto">
+    <source src="Tu Jo Hain-Downringtone.com.mp3" type="audio/mpeg">
+</audio>
+
+
+<!-- OPENING POPUP -->
+
+<div class="popup" id="birthdayPopup">
+
+    <div class="popup-box">
+
+        <div class="big-heart">💗</div>
+
+        <h2>Hey Yashika! 🌸</h2>
+
+        <p>
+            Someone made a little birthday surprise
+            especially for you... 🎀
+        </p>
+
+        <button class="open-btn" onclick="openBirthday()">
+            Open Your Surprise 💕
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- FLOATING HEARTS -->
+
+<div class="heart">💗</div>
+<div class="heart">💕</div>
+<div class="heart">💖</div>
+<div class="heart">💗</div>
+<div class="heart">💞</div>
+
+
+<!-- MAIN WEBSITE -->
+
+<div class="container">
+
+    <div class="ribbon">
+        ✨ A Special Day ✨
+    </div>
+
+    <div class="cake">
+        🎂
+    </div>
+
+    <h1>
+        Happy Birthday
+    </h1>
+
+    <div class="name">
+        Yashika Verma 💗
+    </div>
+
+    <div class="date">
+        🌸 18 September 🌸
+    </div>
+
+
+    <div class="message-box">
+
+        <p class="message">
+
+            Dear Yashika 💕,
+
+            <br><br>
+
+            Wishing you the happiest birthday ever! 🎂✨
+
+            <br><br>
+
+            May your special day be filled with beautiful
+            smiles, wonderful memories, happiness and
+            lots of love. You deserve all the good things
+            life has to offer. 🌷
+
+            <br><br>
+
+            Keep smiling, keep shining and always stay
+            the amazing person you are. 💖
+
+            <br><br>
+
+            <b>
+                Happy Birthday once again, Yashika! 🎀
+            </b>
+
+        </p>
+
+    </div>
+
+
+    <button class="surprise-btn" onclick="showSurprise()">
+        💝 One More Surprise
+    </button>
+
+
+    <div id="surprise">
+
+        🌸✨ You are truly special! ✨🌸
+
+        <br><br>
+
+        May this new year of your life bring
+        countless happy moments and beautiful memories.
+
+        <br><br>
+
+        💗 <b>From your Best Friend</b> 💗
+
+    </div>
+
+
+    <footer>
+        Made with 💗, friendship & lots of good wishes
+    </footer>
+
+</div>
+
+
+<script>
+
+/* ---------- OPEN BIRTHDAY WEBSITE ---------- */
+
+function openBirthday() {
+
+    document.getElementById("birthdayPopup").style.display = "none";
+
+    /*
+       Start the music after the button is clicked.
+       This is important because mobile browsers
+       usually block audio that tries to autoplay.
+    */
+
+    const music = document.getElementById("birthdayMusic");
+
+    music.volume = 0.55;
+
+    music.play().catch(function(error) {
+        console.log("Music could not start:", error);
+    });
+
+    createHearts();
+}
+
+
+/* ---------- SURPRISE BUTTON ---------- */
+
+function showSurprise() {
+
+    document.getElementById("surprise").style.display = "block";
+
+    createHearts();
+}
+
+
+/* ---------- EXTRA HEART ANIMATION ---------- */
+
+function createHearts() {
+
+    for (let i = 0; i < 20; i++) {
+
+        let heart = document.createElement("div");
+
+        heart.innerHTML =
+            ["💗", "💖", "💕", "✨", "🌸"][
+                Math.floor(Math.random() * 5)
+            ];
+
+        heart.style.position = "fixed";
+
+        heart.style.left =
+            Math.random() * 100 + "vw";
+
+        heart.style.top = "65vh";
+
+        heart.style.fontSize =
+            (20 + Math.random() * 20) + "px";
+
+        heart.style.zIndex = "999";
+
+        heart.style.transition =
+            "all 1.8s ease";
+
+        document.body.appendChild(heart);
+
+
+        setTimeout(() => {
+
+            heart.style.transform =
+                "translateY(-500px) rotate(360deg)";
+
+            heart.style.opacity = "0";
+
+        }, 50);
+
+
+        setTimeout(() => {
+
+            heart.remove();
+
+        }, 2000);
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>
